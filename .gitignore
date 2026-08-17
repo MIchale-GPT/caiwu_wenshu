@@ -1,0 +1,52 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+
+# Runtime data and user uploads
+runtime-data/
+data/
+uploads/
+logs/
+*.log
+*.pid
+tmp/
+temp/
+
+# External models and generated indexes
+models/
+model-files/
+vector-data/
+*.onnx
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node and frontend builds
+node_modules/
+dist/
+.vite/
+coverage/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local scratch issue tracker, if used later
+.scratch/
